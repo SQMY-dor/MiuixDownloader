@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Multi-stream parallel bars representing multi-threaded download -->
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M42,30 C42,28.34 43.34,27 45,27 C46.66,27 48,28.34 48,30 L48,46 L42,46 Z" />
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M60,30 C60,28.34 61.34,27 63,27 C64.66,27 66,28.34 66,30 L66,46 L60,46 Z" />
+    <!-- Central download arrow -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M51,26 C51,24.34 52.34,23 54,23 C55.66,23 57,24.34 57,26 L57,56.5 L66.5,47 C67.67,45.83 69.57,45.83 70.74,47 C71.91,48.17 71.91,50.07 70.74,51.24 L56.12,65.86 C54.95,67.03 53.05,67.03 51.88,65.86 L37.26,51.24 C36.09,50.07 36.09,48.17 37.26,47 C38.43,45.83 40.33,45.83 41.5,47 L51,56.5 Z" />
+    <!-- Base tray -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,74 C34,72.34 35.34,71 37,71 L71,71 C72.66,71 74,72.34 74,74 C74,75.66 72.66,77 71,77 L37,77 C35.34,77 34,75.66 34,74 Z" />
+</vector>
